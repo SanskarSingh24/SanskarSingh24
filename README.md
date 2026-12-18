@@ -239,7 +239,7 @@ A featured project in my engineering portfolio.
 
 <img src="./assets/hackerrank-orchestrate-december26.gif" width="100%" alt="December 2026 HackerRank Orchestrate Certificate" />
 
-<img src="https://img.shields.io/badge-BRONZE%20MEDAL-TOP%2015%25-16A34A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/BRONZE%20MEDAL-TOP%2015%25-16A34A?style=for-the-badge" />
 
 <sub>Final Rank: 634 / 4,459</sub>
 
@@ -250,7 +250,7 @@ A featured project in my engineering portfolio.
 
 <img src="./assets/hackerrank-orchestrate-october26.gif" width="100%" alt="October 2026 HackerRank Orchestrate Certificate" />
 
-<img src="https://img.shields.io/badge-TOP-21%25-2563EB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/TOP-21%25-2563EB?style=for-the-badge" />
 
 <sub>Final Rank: 854 / 4,094</sub>
 
