@@ -341,19 +341,63 @@ A dedicated project in my development portfolio.
 </div>
 
 
-06 / GitHub activity
-<div align="center"><a href="https://github.com/SanskarSingh24">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=SanskarSingh24&show_icons=true&hide_border=true&bg_color=111110&title_color=FAF9F5&text_color=B8C0CC&icon_color=8AB4F8&rank_icon=github&include_all_commits=true" alt="Sanskar's GitHub statistics" />
-</a>
-<a href="https://github.com/SanskarSingh24">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SanskarSingh24&layout=compact&hide_border=true&bg_color=111110&title_color=FAF9F5&text_color=B8C0CC&langs_count=8" alt="Most used programming languages" />
-</a><a href="https://github.com/SanskarSingh24">
-  <img width="72%" src="https://streak-stats.demolab.com?user=SanskarSingh24&hide_border=true&background=111110&ring=8AB4F8&fire=8AB4F8&currStreakLabel=FAF9F5&sideLabels=B8C0CC&dates=7D8590&currStreakNum=FAF9F5&sideNums=FAF9F5" alt="GitHub contribution streak" />
-</a><a href="https://github.com/SanskarSingh24">
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=SanskarSingh24&bg_color=111110&color=B8C0CC&line=8AB4F8&point=FAF9F5&area=true&hide_border=true" alt="GitHub contribution activity graph" />
-</a><a href="https://github.com/SanskarSingh24?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore-All%20Repositories-20242d?style=for-the-badge&logo=github&logoColor=FAF9F5" alt="Explore all repositories" />
-</a></div>Featured public repository
+
+<div align="center">
+
+## 05 / GITHUB ACTIVITY
+
+`CONTRIBUTIONS` · `CONSISTENCY` · `DEVELOPMENT`
+
+**Every contribution is a step forward.**
+
+</div>
+
+<!-- CONTRIBUTION GRAPH -->
+<div align="center">
+
+### ◈ CONTRIBUTION OVERVIEW
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SanskarSingh24&bg_color=111110&color=FAF9F5&line=3B82F6&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Activity Graph"/>
+
+</div>
+
+<!-- GITHUB STREAK -->
+<div align="center">
+
+### ◈ CONSISTENCY
+
+<img height="165" src="https://streak-stats.demolab.com?user=SanskarSingh24&theme=dark&background=111110&ring=3B82F6&fire=3B82F6&currStreakLabel=FAF9F5&sideLabels=FAF9F5&dates=9CA3AF&hide_border=true" alt="GitHub Streak Statistics"/>
+
+</div>
+
+<!-- LANGUAGE DISTRIBUTION -->
+<div align="center">
+
+### ◈ LANGUAGE DISTRIBUTION
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SanskarSingh24&layout=compact&theme=transparent&bg_color=111110&title_color=FAF9F5&text_color=9CA3AF&hide_border=true&langs_count=8" alt="Most Used Languages"/>
+
+</div>
+
+<!-- CONTRIBUTION SNAKE -->
+<div align="center">
+
+### ◈ CONTRIBUTION SNAKE
+
+<img width="100%" src="https://raw.githubusercontent.com/SanskarSingh24/SanskarSingh24/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation"/>
+
+</div>
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/EXPLORE-GITHUB-111110?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SanskarSingh24)
+
+**CODE · CONTRIBUTE · REPEAT**
+
+</div>
+
+
+Featured public repository
 <div align="center"><a href="https://github.com/SanskarSingh24/NEXORA">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=SanskarSingh24&repo=NEXORA&hide_border=true&bg_color=111110&title_color=FAF9F5&text_color=B8C0CC&icon_color=8AB4F8" alt="NEXORA repository card" />
 </a></div>Note: GitHub's language and contribution cards are generated from public GitHub data. Private-repository activity may not appear unless the relevant service and account settings support it. The repository card above highlights the public NEXORA repository; add other public project cards when their exact repository URLs are ready.
