@@ -81,20 +81,97 @@
 
 
 
-02 / Technology stack
-<div align="center">Languages
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css&perline=7" alt="Python, Java, C, C++, JavaScript, HTML and CSS" />
-AI, Data & Analytics
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib" />
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=111111" alt="Power BI" />
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
-<img src="https://img.shields.io/badge/YOLO-111111?style=for-the-badge&logoColor=white" alt="YOLO" />
-Frontend & Backend
-<img src="https://skillicons.dev/icons?i=react,vite,nodejs,fastapi,django&perline=5" alt="React, Vite, Node.js, FastAPI and Django" />
-Databases, Cloud & Developer Tools
-<img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,aws,git,github,docker,vscode,linux&perline=9" alt="PostgreSQL, MySQL, Supabase, AWS, Git, GitHub, Docker, VS Code and Linux" /></div><details>
+
+<div align="center">
+
+## 02 / TECHNOLOGY STACK
+
+`LANGUAGES` · `AI / ML` · `BACKEND` · `DATA` · `TOOLS`
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**◈ PROGRAMMING LANGUAGES**
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js" />
+</p>
+
+`Python` `Java` `C` `C++` `JavaScript`
+
+</td>
+<td width="50%" valign="top">
+
+**◈ AI / ML & DATA SCIENCE**
+
+<p>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv" />
+</p>
+
+`Machine Learning` `Computer Vision` `Pandas` `NumPy` `Scikit-learn`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**◈ BACKEND & DATABASES**
+
+<p>
+<img src="https://skillicons.dev/icons?i=fastapi,django,nodejs,postgres,mysql,mongodb" />
+</p>
+
+`FastAPI` `Django` `Node.js` `PostgreSQL` `MySQL` `MongoDB`
+
+</td>
+<td width="50%" valign="top">
+
+**◈ FRONTEND & DEVELOPMENT**
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,vite" />
+</p>
+
+`HTML5` `CSS3` `React` `Vite` `REST APIs`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**◈ CLOUD & DEVOPS**
+
+<p>
+<img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux" />
+</p>
+
+`AWS` `Docker` `Git` `GitHub` `Linux`
+
+</td>
+<td width="50%" valign="top">
+
+**◈ ANALYTICS & TOOLS**
+
+<p>
+<img src="https://skillicons.dev/icons?i=vscode,postman,anaconda" />
+</p>
+
+`Power BI` `Jupyter` `VS Code` `Postman` `SQL`
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+**ALWAYS LEARNING · ALWAYS BUILDING**
+
+</div>
+
+  
 <summary><b>Tools and concepts I work with</b></summary>Area	Tools / concepts
 Programming	Python, Java, C, C++, JavaScript, SQL
 Data & BI	Pandas, NumPy, Matplotlib, Power BI, data cleaning, EDA, dashboards
@@ -144,6 +221,8 @@ A selection of projects and product directions that reflect what I like building
 - Applied computer vision: camera streams, object detection, multi-camera workflows, and real-time monitoring.
 - Data products: turning raw datasets into clear metrics, dashboards, and useful decisions.
 - AI infrastructure: local inference, model selection, API integrations, and orchestration.
+
+
 04 / Milestones & community
 - Google Student Ambassador — selected and completed the 2025 program; participated in student technology community activities.
 - Smart India Hackathon 2026 — achieved internal selection rank 14 out of 50 selected in the institute-level process, from 350+ participants.
@@ -151,6 +230,8 @@ A selection of projects and product directions that reflect what I like building
 - IGNITIA 2027 — selected for the Technical Head role after the first selection round.
 - AWS Student AI Bootcamp — explored RAG and Amazon Bedrock Knowledge Bases.
 - AWS Cloud Practitioner Essentials — completed foundational cloud learning.
+
+
 05 / Engineering notes
 I like thinking about the architecture behind a product, not only the interface. The diagrams below describe the high-level design direction of two projects; they are conceptual architecture views, not a claim that every component is production-deployed.
 <details open>
