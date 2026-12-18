@@ -1,4 +1,3 @@
-
 <!--
   SANSKAR SINGH — GitHub Profile README
   Place this file in the public repository: SanskarSingh24/SanskarSingh24
@@ -297,7 +296,7 @@ A featured project in my engineering portfolio.
 <a href="https://www.linkedin.com/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:baghelsanskarsingh43@gmail.com">
 <img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
