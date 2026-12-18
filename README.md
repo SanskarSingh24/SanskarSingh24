@@ -10,16 +10,42 @@
   <a href="https://github.com/SanskarSingh24"><img src="https://img.shields.io/badge/GitHub-SanskarSingh24-111110?style=for-the-badge&logo=github&logoColor=FAF9F5" alt="GitHub" /></a>
   <img src="https://img.shields.io/badge/Focus-AI%20%2F%20ML%20%7C%20Data%20%7C%20Backend-20242d?style=for-the-badge" alt="Focus areas" />
   <img src="https://img.shields.io/badge/Based%20in-Kanpur%2C%20India-20242d?style=for-the-badge&logo=googlemaps&logoColor=8AB4F8" alt="Location" />
-</p>About · Stack · Featured Work · Experience · Architecture · Activity · Connect
-</div>01 / About me
-Hey! I'm Sanskar Singh, a third-year B.Tech Data Science student at PSIT, Kanpur. I'm interested in building at the intersection of AI/ML, data engineering, and software development.
 
-I enjoy taking ideas beyond a notebook or prototype: understanding the problem, working with data, designing APIs and databases, building usable interfaces, and thinking about how the complete system behaves. My current learning direction is Data Engineering and Applied AI, while continuing to strengthen programming, DSA, backend development, and system design.
-- Currently building and evolving NEXORA, an AI-assisted crowd intelligence platform.
-- Developing OmniChat, a multi-model AI assistant concept focused on accessible model choices.
-- Interested in computer vision, explainable AI, RAG, LLM workflows, analytics, and real-time applications.
-- I also enjoy technical communities, organizing events, collaborating with teams, and learning by building.
-Build for a real problem. Understand every layer. Keep improving the craft.
+<h2>01 / About Me</h2>
+<h2>02 / Technology Stack</h2>
+<h2>03 / Featured Work</h2>
+<h2>04 / Experience & Achievements</h2>
+<h2>05 / System Architecture</h2>
+<h2>06 / GitHub Activity</h2>
+<h2>07 / Beyond Code</h2>
+<h2>08 / Let's Connect</h2>
+<div align="center">
+
+### 01 / ABOUT ME
+
+**Hey, I'm Sanskar Singh.** 👋
+
+Third-year B.Tech Data Science student at **PSIT, Kanpur**, passionate about building at the intersection of **AI/ML, Data Engineering, and Software Development.**
+
+*Turning ideas into intelligent, scalable, and practical systems.*
+
+</div>
+
+I enjoy taking ideas beyond notebooks and prototypes — understanding real-world problems, working with data, designing APIs and databases, building usable interfaces, and engineering systems that work end to end.
+
+My current learning direction is **Data Engineering and Applied AI**, while continuously strengthening my foundations in programming, DSA, backend development, and system design.
+
+- ◈ **Building:** NEXORA — AI-assisted crowd intelligence and management.
+- ◈ **Developing:** OmniChat — an open-source, multi-model AI assistant.
+- ◈ **Exploring:** Computer Vision, Explainable AI, RAG, LLM workflows, and real-time analytics.
+- ◈ **Beyond Code:** Technical communities, hackathons, event organization, teamwork, and collaborative engineering.
+
+<div align="center">
+
+**BUILD FOR REAL PROBLEMS. UNDERSTAND EVERY LAYER. KEEP IMPROVING.**
+
+</div>
+
 
 02 / Technology stack
 <div align="center">Languages
