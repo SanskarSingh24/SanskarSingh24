@@ -11,14 +11,8 @@
   <img src="https://img.shields.io/badge/Focus-AI%20%2F%20ML%20%7C%20Data%20%7C%20Backend-20242d?style=for-the-badge" alt="Focus areas" />
   <img src="https://img.shields.io/badge/Based%20in-Kanpur%2C%20India-20242d?style=for-the-badge&logo=googlemaps&logoColor=8AB4F8" alt="Location" />
 
-<h2>01 / About Me</h2>
-<h2>02 / Technology Stack</h2>
-<h2>03 / Featured Work</h2>
-<h2>04 / Experience & Achievements</h2>
-<h2>05 / System Architecture</h2>
-<h2>06 / GitHub Activity</h2>
-<h2>07 / Beyond Code</h2>
-<h2>08 / Let's Connect</h2>
+
+
 <div align="center">
 
 ### 01 / ABOUT ME
