@@ -13,32 +13,72 @@
 
 
 
-<div align="center">
-
-### 01 / ABOUT ME
-
-**Hey, I'm Sanskar Singh.** 👋
-
-Third-year B.Tech Data Science student at **PSIT, Kanpur**, passionate about building at the intersection of **AI/ML, Data Engineering, and Software Development.**
-
-*Turning ideas into intelligent, scalable, and practical systems.*
-
-</div>
-
-I enjoy taking ideas beyond notebooks and prototypes — understanding real-world problems, working with data, designing APIs and databases, building usable interfaces, and engineering systems that work end to end.
-
-My current learning direction is **Data Engineering and Applied AI**, while continuously strengthening my foundations in programming, DSA, backend development, and system design.
-
-- ◈ **Building:** NEXORA — AI-assisted crowd intelligence and management.
-- ◈ **Developing:** OmniChat — an open-source, multi-model AI assistant.
-- ◈ **Exploring:** Computer Vision, Explainable AI, RAG, LLM workflows, and real-time analytics.
-- ◈ **Beyond Code:** Technical communities, hackathons, event organization, teamwork, and collaborative engineering.
 
 <div align="center">
 
-**BUILD FOR REAL PROBLEMS. UNDERSTAND EVERY LAYER. KEEP IMPROVING.**
+## 01 / ABOUT ME
+
+### Sanskar Singh
+`Data Science Student` · `AI/ML Developer` · `Data Engineering Enthusiast`
+
+📍 Kanpur, India · 🎓 PSIT · B.Tech Data Science
+
+**Building intelligent systems. Turning ideas into engineering.**
+
+[![Focus](https://img.shields.io/badge/FOCUS-AI%20%7C%20DATA%20%7C%20BACKEND-111827?style=flat-square)](#)
+[![Status](https://img.shields.io/badge/STATUS-BUILDING-166534?style=flat-square)](#)
+[![Open Source](https://img.shields.io/badge/OPEN%20SOURCE-YES-1d4ed8?style=flat-square)](#)
 
 </div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**◈ CURRENTLY BUILDING**
+
+- NEXORA — Crowd Intelligence
+- OmniChat — Multi-Model AI
+
+</td>
+<td width="50%" valign="top">
+
+**◈ CURRENTLY EXPLORING**
+
+- Applied AI & Machine Learning
+- Data Engineering & RAG
+- Computer Vision & LLMs
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**◈ CORE INTERESTS**
+
+- Backend Engineering
+- Data Analytics
+- System Design & DSA
+
+</td>
+<td width="50%" valign="top">
+
+**◈ BEYOND CODE**
+
+- Hackathons & Research
+- Technical Communities
+- Leadership & Collaboration
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+`THINK` → `BUILD` → `EXPERIMENT` → `IMPROVE`
+
+</div>
+
 
 
 02 / Technology stack
