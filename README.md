@@ -160,9 +160,7 @@ A featured development project in my engineering portfolio.
 
 ## 04 / ENGINEERING INTERESTS
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+\<table> \<tr> \<td width="50%" valign="top">
 
 ### ◈ AI & INTELLIGENCE
 
@@ -172,8 +170,7 @@ A featured development project in my engineering portfolio.
 - Computer Vision
 - Model Fine-tuning
 
-\</td>
-\<td width="50%" valign="top">
+\</td> \<td width="50%" valign="top">
 
 ### ◈ DATA ENGINEERING
 
@@ -183,10 +180,7 @@ A featured development project in my engineering portfolio.
 - Data Warehousing
 - Analytics Systems
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
 
 ### ◈ BACKEND ENGINEERING
 
