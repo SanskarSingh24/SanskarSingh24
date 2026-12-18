@@ -1,30 +1,33 @@
 
+<div align="center">
 
-\<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:111110,40:172554,75:312E81,100:111110&text=SANSKAR%20SINGH&fontColor=FAF9F5&fontSize=48&fontAlignY=38&desc=BUILDING%20INTELLIGENT%20SYSTEMS&descAlignY=58&descSize=15&animation=fadeIn" width="100%" />
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&height=230&color=0:111110,35:172554,70:312E81,100:111110&text=SANSKAR%20SINGH&fontColor=FAF9F5&fontSize=48&fontAlignY=38&desc=BUILDING%20INTELLIGENT%20SYSTEMS&descAlignY=58&descSize=15&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=230\&color=0:111110,35:172554,70:312E81,100:111110\&text=SANSKAR%20SINGH\&fontColor=FAF9F5\&fontSize=48\&fontAlignY=38\&desc=BUILDING%20INTELLIGENT%20SYSTEMS\&descAlignY=58\&descSize=15\&animation=fadeIn)" width="100%" />
+<a href="https://readme-typing-svg.demolab.com">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=650&lines=Data+Science+Student+%7C+PSIT+Kanpur;AI%2FML+%26+Data+Engineering+Enthusiast;Backend+Developer+%7C+Problem+Solver;Turning+Ideas+Into+Intelligent+Systems" alt="Typing SVG" />
+</a>
 
-\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=650&lines=Data+Science+Student+%7C+PSIT+Kanpur;AI%2FML+%26+Data+Engineering+Enthusiast;Backend+Developer+%7C+Problem+Solver;Turning+Ideas+Into+Intelligent+Systems](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=18\&duration=2800\&pause=900\&color=60A5FA\&center=true\&vCenter=true\&width=650\&lines=Data+Science+Student+%7C+PSIT+Kanpur;AI%2FML+%26+Data+Engineering+Enthusiast;Backend+Developer+%7C+Problem+Solver;Turning+Ideas+Into+Intelligent+Systems)" alt="Typing SVG" />
-\</a>
+<br/>
 
-\<br/>
+<a href="https://github.com/SanskarSingh24">
+<img src="https://img.shields.io/badge/GitHub-SanskarSingh24-111110?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<img src="https://img.shields.io/badge/FOCUS-AI%20%2F%20DATA%20%2F%20BACKEND-1D4ED8?style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=SanskarSingh24&style=for-the-badge&color=312E81&label=PROFILE+VIEWS" />
 
-\<a href="[https://github.com/SanskarSingh24](https://github.com/SanskarSingh24)"> \<img src="[https://img.shields.io/badge/GitHub-SanskarSingh24-111110?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-SanskarSingh24-111110?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a> \<img src="[https://img.shields.io/badge/FOCUS-AI%20%2F%20DATA%20%2F%20BACKEND-1D4ED8?style=for-the-badge](https://img.shields.io/badge/FOCUS-AI%20%2F%20DATA%20%2F%20BACKEND-1D4ED8?style=for-the-badge)" /> \<img src="[https://komarev.com/ghpvc/?username=SanskarSingh24&style=for-the-badge&color=312E81&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=SanskarSingh24\&style=for-the-badge\&color=312E81\&label=PROFILE+VIEWS)" />
-
-\<br/>\<br/>
+<br/><br/>
 
 **THINK DEEP. BUILD SMART. KEEP EXPLORING.**
 
-\</div>
+</div>
 
 ---
 
 ## 01 / ABOUT ME
 
-\<table>
-\<tr>
-\<td width="55%" valign="top">
+<table>
+<tr>
+<td width="55%" valign="top">
 
 ### ◈ WHO AM I?
 
@@ -38,7 +41,8 @@ I enjoy building intelligent applications, exploring emerging technologies and s
 - ⚙️ Backend & Software Development
 - 🚀 Hackathons & Innovation
 
-\</td> \<td width="45%" valign="top">
+</td>
+<td width="45%" valign="top">
 
 ### ◈ CURRENT FOCUS
 
@@ -48,7 +52,7 @@ I enjoy building intelligent applications, exploring emerging technologies and s
 - Learning Data Engineering
 - Improving DSA & System Design
 
-\<br/>
+<br/>
 
 ### ◈ BEYOND CODE
 
@@ -56,57 +60,61 @@ I enjoy building intelligent applications, exploring emerging technologies and s
 - PSIT Vyomnauts — Secretary
 - IGNITIA 2027 — Technical Head
 
-\</td> \</tr> \</table>
+</td>
+</tr>
+</table>
 
-\<div align="center">
+<div align="center">
 
 `IDEATE` → `ENGINEER` → `EXPERIMENT` → `EVOLVE`
 
-\</div>
+</div>
 
 ---
 
 ## 02 / TECH STACK
 
-\<div align="center">
+<div align="center">
 
 ### ◈ PROGRAMMING LANGUAGES
 
-\<img src="[https://skillicons.dev/icons?i=python,java,c,cpp,js&theme=dark](https://skillicons.dev/icons?i=python,java,c,cpp,js\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js&theme=dark" alt="Programming Languages" />
 
 ### ◈ AI / ML & DATA SCIENCE
 
-\<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch,opencv&theme=dark](https://skillicons.dev/icons?i=tensorflow,pytorch,opencv\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv&theme=dark" alt="AI and ML Technologies" />
 
 `Pandas` · `NumPy` · `Scikit-learn` · `Computer Vision` · `LLMs` · `RAG`
 
 ### ◈ BACKEND & DATABASES
 
-\<img src="[https://skillicons.dev/icons?i=fastapi,django,nodejs,postgres,mysql,mongodb,supabase&theme=dark](https://skillicons.dev/icons?i=fastapi,django,nodejs,postgres,mysql,mongodb,supabase\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=fastapi,django,nodejs,postgres,mysql,mongodb,supabase&theme=dark" alt="Backend Technologies" />
 
 ### ◈ FRONTEND DEVELOPMENT
 
-\<img src="[https://skillicons.dev/icons?i=html,css,react,vite&theme=dark](https://skillicons.dev/icons?i=html,css,react,vite\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=html,css,react,vite&theme=dark" alt="Frontend Technologies" />
 
 ### ◈ CLOUD, DEVOPS & TOOLS
 
-\<img src="[https://skillicons.dev/icons?i=aws,docker,git,github,linux,vscode,postman&theme=dark](https://skillicons.dev/icons?i=aws,docker,git,github,linux,vscode,postman\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,vscode,postman&theme=dark" alt="Development Tools" />
 
 `Power BI` · `Jupyter Notebook` · `VS Code` · `GitHub`
 
-\</div>
+</div>
 
 ---
 
 ## 03 / FEATURED PROJECTS
 
-\<div align="center">
+<div align="center">
 
 **ENGINEERING IDEAS INTO REAL-WORLD APPLICATIONS**
 
-\</div>
+</div>
 
-\<table> \<tr> \<td width="50%" valign="top">
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### ◈ 01 — NEXORA
 
@@ -118,7 +126,8 @@ A crowd management platform combining computer vision, real-time analytics and i
 
 [↗ Explore Repository](https://github.com/SanskarSingh24/NEXORA)
 
-\</td> \<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### ◈ 02 — OmniChat
 
@@ -130,7 +139,10 @@ An open-source AI assistant focused on bringing multiple AI models into one unif
 
 [↗ Explore Repository](https://github.com/SanskarSingh24/OmniChat)
 
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### ◈ 03 — Regional Sales Analysis
 
@@ -142,7 +154,8 @@ A data analytics project using Python and Power BI to explore sales data and unc
 
 [↗ Explore Repository](https://github.com/SanskarSingh24/sales_analysis)
 
-\</td> \<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### ◈ 04 — Xpenso
 
@@ -154,13 +167,17 @@ A featured development project in my engineering portfolio.
 
 [↗ Explore Repository](https://github.com/SanskarSingh24/Xpenso)
 
-\</td> \</tr> \</table>
+</td>
+</tr>
+</table>
 
 ---
 
 ## 04 / ENGINEERING INTERESTS
 
-\<table> \<tr> \<td width="50%" valign="top">
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### ◈ AI & INTELLIGENCE
 
@@ -170,7 +187,8 @@ A featured development project in my engineering portfolio.
 - Computer Vision
 - Model Fine-tuning
 
-\</td> \<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### ◈ DATA ENGINEERING
 
@@ -180,7 +198,10 @@ A featured development project in my engineering portfolio.
 - Data Warehousing
 - Analytics Systems
 
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### ◈ BACKEND ENGINEERING
 
@@ -190,8 +211,8 @@ A featured development project in my engineering portfolio.
 - WebSockets
 - Scalable Services
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### ◈ SYSTEM DESIGN
 
@@ -201,9 +222,12 @@ A featured development project in my engineering portfolio.
 - Distributed Systems
 - Fault Tolerance
 
-\</td> \</tr> \</table>
+</td>
+</tr>
+</table>
 
-\<details> \<summary>\<b>◈ MY ENGINEERING PRINCIPLES\</b>\</summary>
+<details>
+<summary><b>◈ MY ENGINEERING PRINCIPLES</b></summary>
 
 - Build solutions around real-world problems.
 - Prefer clean, modular and maintainable code.
@@ -211,67 +235,71 @@ A featured development project in my engineering portfolio.
 - Experiment, measure and improve.
 - Keep learning beyond the technology stack.
 
-\</details>
+</details>
 
 ---
 
 ## 05 / EXPERIENCE & ACHIEVEMENTS
 
-\<div align="center">
-
-| Achievement                  | Details                                            |
-| :--------------------------- | :------------------------------------------------- |
-| 🏅 Google Student Ambassador | Google Ambassador Program 2025                     |
-| 🚀 Smart India Hackathon     | Internal Rank 14 — Selected from 350+ participants |
-| 🛰️ PSIT Vyomnauts           | Club Secretary                                     |
-| ⚡ IGNITIA 2027               | Selected — Technical Head                          |
-| ☁️ AWS                       | Cloud Practitioner Essentials completed            |
-| 📊 Microsoft Fabric          | DP-700 certification selected                      |
-
-\</div>
+| Achievement | Details |
+|:---|:---|
+| 🏅 Google Student Ambassador | Google Ambassador Program 2025 |
+| 🚀 Smart India Hackathon | Internal Rank 14 — Selected from 350+ participants |
+| 🛰️ PSIT Vyomnauts | Club Secretary |
+| ⚡ IGNITIA 2027 | Selected — Technical Head |
+| ☁️ AWS | Cloud Practitioner Essentials completed |
+| 📊 Microsoft Fabric | DP-700 certification selected |
 
 ---
 
 ## 06 / GITHUB ACTIVITY
 
-\<div align="center">
+<div align="center">
 
 ### ◈ CONTRIBUTION GRAPH
 
-\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=SanskarSingh24&bg_color=111110&color=FAF9F5&line=3B82F6&point=8B5CF6&area=true&hide_border=true&custom_title=Contribution%20Activity](https://github-readme-activity-graph.vercel.app/graph?username=SanskarSingh24\&bg_color=111110\&color=FAF9F5\&line=3B82F6\&point=8B5CF6\&area=true\&hide_border=true\&custom_title=Contribution%20Activity)" alt="GitHub Contribution Graph" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SanskarSingh24&bg_color=111110&color=FAF9F5&line=3B82F6&point=8B5CF6&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub Contribution Graph" />
 
 ### ◈ STREAK & CONSISTENCY
 
-\<img height="170" src="[https://streak-stats.demolab.com?user=SanskarSingh24&theme=dark&background=111110&ring=3B82F6&fire=8B5CF6&currStreakLabel=FAF9F5&sideLabels=FAF9F5&dates=9CA3AF&hide_border=true](https://streak-stats.demolab.com?user=SanskarSingh24\&theme=dark\&background=111110\&ring=3B82F6\&fire=8B5CF6\&currStreakLabel=FAF9F5\&sideLabels=FAF9F5\&dates=9CA3AF\&hide_border=true)" alt="GitHub Streak" />
+<img height="170" src="https://streak-stats.demolab.com?user=SanskarSingh24&theme=dark&background=111110&ring=3B82F6&fire=8B5CF6&currStreakLabel=FAF9F5&sideLabels=FAF9F5&dates=9CA3AF&hide_border=true" alt="GitHub Streak" />
 
 ### ◈ LANGUAGE DISTRIBUTION
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SanskarSingh24&layout=compact&theme=transparent&bg_color=111110&title_color=60A5FA&text_color=FAF9F5&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=SanskarSingh24\&layout=compact\&theme=transparent\&bg_color=111110\&title_color=60A5FA\&text_color=FAF9F5\&hide_border=true\&langs_count=8)" alt="Top Languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SanskarSingh24&layout=compact&theme=transparent&bg_color=111110&title_color=60A5FA&text_color=FAF9F5&hide_border=true&langs_count=8" alt="Top Languages" />
 
 ### ◈ CONTRIBUTION SNAKE
 
-\<img width="100%" src="[https://raw.githubusercontent.com/SanskarSingh24/SanskarSingh24/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/SanskarSingh24/SanskarSingh24/output/github-contribution-grid-snake-dark.svg)" alt="Contribution Snake Animation" />
+<img width="100%" src="https://raw.githubusercontent.com/SanskarSingh24/SanskarSingh24/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
 
-\</div>
+</div>
 
 ---
 
 ## 07 / LET'S CONNECT
 
-\<div align="center">
+<div align="center">
 
 **OPEN TO COLLABORATION, INNOVATION & NEW OPPORTUNITIES.**
 
-\<a href="[https://github.com/SanskarSingh24](https://github.com/SanskarSingh24)"> \<img src="[https://img.shields.io/badge/GitHub-111110?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-111110?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a> \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a> \<a href="mailto\:YOUR_EMAIL"> \<img src="[https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-7C3AED?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
+<a href="https://github.com/SanskarSingh24">
+<img src="https://img.shields.io/badge/GitHub-111110?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&height=2&color=0:3B82F6,50:8B5CF6,100:14B8A6](https://capsule-render.vercel.app/api?type=rect\&height=2\&color=0:3B82F6,50:8B5CF6,100:14B8A6)" width="80%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:3B82F6,50:8B5CF6,100:14B8A6" width="80%" />
 
 ### `BUILD. LEARN. REPEAT.`
 
 *Thanks for visiting my profile.*
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:111110,50:172554,100:312E81](https://capsule-render.vercel.app/api?type=waving\&height=110\&section=footer\&color=0:111110,50:172554,100:312E81)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:111110,50:172554,100:312E81" width="100%" />
 
-\</div>
+</div>
