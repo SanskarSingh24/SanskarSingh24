@@ -16,12 +16,8 @@
 
 <div align="center">
 
-## 01 / ABOUT ME
+ABOUT ME
 
-### Sanskar Singh
-`Data Science Student` · `AI/ML Developer` · `Data Engineering Enthusiast`
-
-📍 Kanpur, India · 🎓 PSIT · B.Tech Data Science
 
 **Building intelligent systems. Turning ideas into engineering.**
 
@@ -181,55 +177,80 @@ Backend	FastAPI, Django, Node.js, REST APIs, WebSockets
 Frontend	React, Vite, HTML, CSS, JavaScript
 Databases	PostgreSQL, MySQL, Supabase
 Workflow	Git, GitHub, VS Code, Linux, AWS fundamentals
-</details>03 / Featured work
-A selection of projects and product directions that reflect what I like building: practical systems that combine data, AI, and software engineering.
+</details>
+
+
+<div align="center">
+
+## 03 / FEATURED REPOSITORIES
+
+`SELECTED PROJECTS` · `REAL-WORLD ENGINEERING` · `OPEN SOURCE`
+
+</div>
+
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>◈ NEXORA</h3>
-      <p><b>AI-powered crowd intelligence & management</b></p>
-      <p>A crowd monitoring and decision-support platform exploring camera-based occupancy monitoring, computer vision, risk indicators, live dashboards, explainable alerts, and staff response workflows.</p>
-      <p><code>React</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>YOLO</code> <code>WebSockets</code> <code>SHAP</code></p>
-      <a href="https://github.com/SanskarSingh24/NEXORA"><img src="https://img.shields.io/badge/VIEW%20REPOSITORY-111110?style=for-the-badge&logo=github&logoColor=white" alt="View NEXORA repository" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>◈ OmniChat</h3>
-      <p><b>A unified workspace for AI models</b></p>
-      <p>An open-source, zero-cost-first chatbot concept aiming to bring multiple available AI models into one clean experience, with model selection, local-model support, voice input, and usage visibility.</p>
-      <p><code>FastAPI</code> <code>Supabase</code> <code>Ollama</code> <code>LLM APIs</code></p>
-      <p><sub>Product in development — repository link to be added when public.</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>◈ Regional Sales Analysis</h3>
-      <p><b>Data analysis & business intelligence</b></p>
-      <p>A practical analytics project using a real dataset, Python, and Power BI to explore regional sales performance and communicate business insights through visualizations.</p>
-      <p><code>Python</code> <code>Power BI</code> <code>EDA</code> <code>Data Visualization</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>◈ NETRA</h3>
-      <p><b>Investigation support through connected evidence</b></p>
-      <p>An exploratory concept for uploading case documents, extracting entities and relationships, and navigating evidence through an interactive knowledge graph.</p>
-      <p><code>Python</code> <code>NLP</code> <code>Entity Extraction</code> <code>Cytoscape.js</code></p>
-      <p><sub>Research / prototype direction.</sub></p>
-    </td>
-  </tr>
-</table>More areas I'm exploring
-- Explainable AI: understanding why a model produces a prediction, including feature attribution and interpretable outputs.
-- RAG systems: document ingestion, chunking, embeddings, retrieval, grounded generation, and citations.
-- Applied computer vision: camera streams, object detection, multi-camera workflows, and real-time monitoring.
-- Data products: turning raw datasets into clear metrics, dashboards, and useful decisions.
-- AI infrastructure: local inference, model selection, API integrations, and orchestration.
+<tr>
+<td width="50%" valign="top">
 
+### ◈ NEXORA
+**AI-Powered Crowd Intelligence**
 
-04 / Milestones & community
-- Google Student Ambassador — selected and completed the 2025 program; participated in student technology community activities.
-- Smart India Hackathon 2026 — achieved internal selection rank 14 out of 50 selected in the institute-level process, from 350+ participants.
-- PSIT Vyomnauts Aerospace Club — Secretary / active organizer; involved in technical sessions, drone and aerospace activities, and student engagement.
-- IGNITIA 2027 — selected for the Technical Head role after the first selection round.
-- AWS Student AI Bootcamp — explored RAG and Amazon Bedrock Knowledge Bases.
-- AWS Cloud Practitioner Essentials — completed foundational cloud learning.
+Real-time crowd monitoring, computer vision, risk analysis and intelligent staff response.
+
+`React` `FastAPI` `YOLO` `PostgreSQL`
+
+[↗ VIEW REPOSITORY](https://github.com/SanskarSingh24/NEXORA)
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ OmniChat
+**Multi-Model AI Assistant**
+
+An open-source AI workspace for model selection, local inference, voice input and unified AI access.
+
+`FastAPI` `Supabase` `Ollama` `LLMs`
+
+[↗ VIEW REPOSITORY](https://github.com/SanskarSingh24/OmniChat)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ Regional Sales Analysis
+**Data Analytics & Business Intelligence**
+
+Sales data exploration, business insights and interactive visualizations.
+
+`Python` `Power BI` `EDA` `Data Visualization`
+
+[↗ VIEW REPOSITORY](https://github.com/SanskarSingh24/sales_analysis)
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ Xpenso
+**Software Development Project**
+
+A dedicated project in my development portfolio.
+
+`TypeScript` `Software Development`
+
+[↗ VIEW REPOSITORY](https://github.com/SanskarSingh24/Xpenso)
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+[![Explore Repositories](https://img.shields.io/badge/EXPLORE-ALL%20REPOSITORIES-111827?style=for-the-badge&logo=github)](https://github.com/SanskarSingh24?tab=repositories)
+
+**BUILDING · EXPERIMENTING · SHIPPING**
+
+</div>
+
 
 
 05 / Engineering notes
