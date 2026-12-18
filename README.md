@@ -253,49 +253,95 @@ A dedicated project in my development portfolio.
 
 
 
-05 / Engineering notes
-I like thinking about the architecture behind a product, not only the interface. The diagrams below describe the high-level design direction of two projects; they are conceptual architecture views, not a claim that every component is production-deployed.
-<details open>
-<summary><b>NEXORA · From camera streams to operational response</b></summary>```mermaid
-flowchart LR
-    A[Camera Sources] --> B[Stream Ingestion]
-    B --> C[Computer Vision / YOLO]
-    C --> D[Occupancy & Crowd Signals]
-    D --> E[Risk Assessment]
-    E --> F[Alert Engine]
-    F --> G[Live Dashboard]
-    F --> H[Staff Response]
-    C --> I[Explainability / SHAP]
-    I --> G
-    D --> J[(PostgreSQL)]
-    E --> J
-```
-</details><details>
-<summary><b>OmniChat · Multi-model assistant workflow</b></summary>```mermaid
-flowchart TD
-    U[User] --> UI[Chat Interface]
-    UI --> API[FastAPI Backend]
-    API --> CTX[User Context & Preferences]
-    API --> ROUTER[Model Selection / Routing]
-    ROUTER --> HOSTED[Hosted Model APIs]
-    ROUTER --> LOCAL[Local Models / Ollama]
-    HOSTED --> NORMALIZE[Response Normalization]
-    LOCAL --> NORMALIZE
-    NORMALIZE --> UI
-    API --> DB[(Supabase / Usage Data)]
-```
-</details><details>
-<summary><b>My typical build loop</b></summary>```mermaid
-flowchart TD
-    P[Identify a real problem] --> R[Research & requirements]
-    R --> D[Data / architecture design]
-    D --> B[Build a small working version]
-    B --> T[Test, evaluate & debug]
-    T --> I[Iterate from feedback]
-    I --> S[Ship & document]
-    S --> T
-```
-</details>06 / GitHub activity
+
+<div align="center">
+
+## 04 / ENGINEERING NOTES
+
+`SYSTEM DESIGN` · `RESEARCH` · `ENGINEERING THINKING`
+
+**Beyond writing code — understanding how systems work.**
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ AI & INTELLIGENCE
+
+- Explainable AI (XAI)
+- RAG & LLM Workflows
+- Model Fine-tuning
+- Computer Vision
+- Embeddings & Retrieval
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ DATA ENGINEERING
+
+- ETL / ELT Pipelines
+- Data Modeling
+- SQL & Query Optimization
+- Data Warehousing
+- Analytics & Visualization
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ BACKEND ENGINEERING
+
+- REST API Design
+- Authentication & Security
+- Database Architecture
+- WebSockets & Real-time Systems
+- Distributed Processing
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ SYSTEM DESIGN
+
+- Scalable Architecture
+- Modular Development
+- Performance Optimization
+- Fault Tolerance
+- Cloud & Deployment
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>◈ Engineering Principles</b></summary>
+
+- Understand the problem before choosing the technology.
+- Design for maintainability, not just functionality.
+- Build modular, reusable components.
+- Measure performance and optimize bottlenecks.
+- Prioritize security, reliability and scalability.
+- Document decisions and learn from experiments.
+
+</details>
+
+<details>
+<summary><b>◈ Current Research & Exploration</b></summary>
+
+`Explainable AI` · `Agentic Workflows` · `Vector Search` · `RAG Systems` · `Computer Vision` · `Real-time Analytics` · `Cloud Architecture`
+
+</details>
+
+<div align="center">
+
+**THINK DEEPER. DESIGN BETTER. ENGINEER SMARTER.**
+
+</div>
+
+
+06 / GitHub activity
 <div align="center"><a href="https://github.com/SanskarSingh24">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=SanskarSingh24&show_icons=true&hide_border=true&bg_color=111110&title_color=FAF9F5&text_color=B8C0CC&icon_color=8AB4F8&rank_icon=github&include_all_commits=true" alt="Sanskar's GitHub statistics" />
 </a>
