@@ -1,21 +1,17 @@
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:111110,40:172554,75:312E81,100:111110&text=SANSKAR%20SINGH&fontColor=FAF9F5&fontSize=48&fontAlignY=38&desc=BUILDING%20INTELLIGENT%20SYSTEMS&descAlignY=58&descSize=15&animation=fadeIn" width="100%" />
-
-<a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=650&lines=Data+Science+Student+%7C+PSIT+Kanpur;AI%2FML+%26+Data+Engineering+Enthusiast;Backend+Developer+%7C+Problem+Solver;Turning+Ideas+Into+Intelligent+Systems" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<a href="https://github.com/SanskarSingh24">
-<img src="https://img.shields.io/badge/GitHub-SanskarSingh24-111110?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<img src="https://img.shields.io/badge/FOCUS-AI%20%2F%20DATA%20%2F%20BACKEND-1D4ED8?style=for-the-badge" />
-<img src="https://komarev.com/ghpvc/?username=SanskarSingh24&style=for-the-badge&color=312E81&label=PROFILE+VIEWS" />
-
-<br/><br/>
+<!--
+  SANSKAR SINGH — GitHub Profile README
+  Place this file in the public repository: SanskarSingh24/SanskarSingh24
+  Theme: premium dark / near-black / ivory / electric blue
+--><div align="center"><a href="https://github.com/SanskarSingh24">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:111110,48:20242d,100:315DAB&text=SANSKAR%20SINGH&fontColor=FAF9F5&fontSize=52&fontAlignY=38&desc=DATA%20SCIENCE%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20SOFTWARE%20ENGINEERING&descAlignY=59&descSize=15&animation=fadeIn" width="100%" alt="Sanskar Singh — Data Science, AI/ML and Software Engineering" />
+</a><a href="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2600&pause=850&color=8AB4F8&center=true&vCenter=true&width=760&lines=Turning+ideas+into+useful+software.;Building+AI-powered+systems+and+data+products.;Exploring+Data+Engineering%2C+AI%2FML+and+Backend+Engineering.;Learn+deeply.+Build+deliberately.+Ship+consistently.">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2600&pause=850&color=8AB4F8&center=true&vCenter=true&width=760&lines=Turning+ideas+into+useful+software.;Building+AI-powered+systems+and+data+products.;Exploring+Data+Engineering%2C+AI%2FML+and+Backend+Engineering.;Learn+deeply.+Build+deliberately.+Ship+consistently." alt="Animated developer introduction" />
+</a><p>
+  <a href="https://github.com/SanskarSingh24"><img src="https://img.shields.io/badge/GitHub-SanskarSingh24-111110?style=for-the-badge&logo=github&logoColor=FAF9F5" alt="GitHub" /></a>
+  <img src="https://img.shields.io/badge/Focus-AI%20%2F%20ML%20%7C%20Data%20%7C%20Backend-20242d?style=for-the-badge" alt="Focus areas" />
+  <img src="https://img.shields.io/badge/Based%20in-Kanpur%2C%20India-20242d?style=for-the-badge&logo=googlemaps&logoColor=8AB4F8" alt="Location" />
+</p>
 
 **THINK DEEP. BUILD SMART. KEEP EXPLORING.**
 
@@ -52,14 +48,6 @@ I enjoy building intelligent applications, exploring emerging technologies and s
 - Learning Data Engineering
 - Improving DSA & System Design
 
-<br/>
-
-### ◈ BEYOND CODE
-
-- Google Student Ambassador
-- PSIT Vyomnauts — Secretary
-- IGNITIA 2027 — Technical Head
-
 </td>
 </tr>
 </table>
@@ -78,25 +66,25 @@ I enjoy building intelligent applications, exploring emerging technologies and s
 
 ### ◈ PROGRAMMING LANGUAGES
 
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js&theme=dark" alt="Programming Languages" />
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js&theme=dark" />
 
 ### ◈ AI / ML & DATA SCIENCE
 
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv&theme=dark" alt="AI and ML Technologies" />
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv&theme=dark" />
 
 `Pandas` · `NumPy` · `Scikit-learn` · `Computer Vision` · `LLMs` · `RAG`
 
 ### ◈ BACKEND & DATABASES
 
-<img src="https://skillicons.dev/icons?i=fastapi,django,nodejs,postgres,mysql,mongodb,supabase&theme=dark" alt="Backend Technologies" />
+<img src="https://skillicons.dev/icons?i=fastapi,django,nodejs,postgres,mysql,mongodb,supabase&theme=dark" />
 
 ### ◈ FRONTEND DEVELOPMENT
 
-<img src="https://skillicons.dev/icons?i=html,css,react,vite&theme=dark" alt="Frontend Technologies" />
+<img src="https://skillicons.dev/icons?i=html,css,react,vite&theme=dark" />
 
 ### ◈ CLOUD, DEVOPS & TOOLS
 
-<img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,vscode,postman&theme=dark" alt="Development Tools" />
+<img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,vscode,postman&theme=dark" />
 
 `Power BI` · `Jupyter Notebook` · `VS Code` · `GitHub`
 
@@ -148,9 +136,9 @@ An open-source AI assistant focused on bringing multiple AI models into one unif
 
 **Data Analytics & Visualization**
 
-A data analytics project using Python and Power BI to explore sales data and uncover meaningful business insights.
+A data analytics project using Python and Power BI to explore sales data and uncover business insights.
 
-`Python` `Pandas` `Power BI` `Data Analysis`
+`Python` `Pandas` `Power BI`
 
 [↗ Explore Repository](https://github.com/SanskarSingh24/sales_analysis)
 
@@ -159,9 +147,9 @@ A data analytics project using Python and Power BI to explore sales data and unc
 
 ### ◈ 04 — Xpenso
 
-**Project in Development**
+**Development Project**
 
-A featured development project in my engineering portfolio.
+A featured project in my engineering portfolio.
 
 `Development` `Problem Solving` `Software Engineering`
 
@@ -177,7 +165,7 @@ A featured development project in my engineering portfolio.
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="25%" valign="top">
 
 ### ◈ AI & INTELLIGENCE
 
@@ -185,39 +173,37 @@ A featured development project in my engineering portfolio.
 - Explainable AI
 - LLMs & RAG
 - Computer Vision
-- Model Fine-tuning
+- Fine-tuning
 
 </td>
-<td width="50%" valign="top">
+<td width="25%" valign="top">
 
 ### ◈ DATA ENGINEERING
 
-- ETL / ELT Pipelines
+- ETL / ELT
 - Data Modeling
-- SQL & Optimization
+- SQL Optimization
 - Data Warehousing
 - Analytics Systems
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="25%" valign="top">
 
 ### ◈ BACKEND ENGINEERING
 
-- REST API Development
-- Database Architecture
-- Authentication Systems
+- REST APIs
+- Database Design
+- Authentication
 - WebSockets
 - Scalable Services
 
 </td>
-<td width="50%" valign="top">
+<td width="25%" valign="top">
 
 ### ◈ SYSTEM DESIGN
 
 - Modular Architecture
-- Performance Optimization
+- Performance
 - Cloud Deployment
 - Distributed Systems
 - Fault Tolerance
@@ -226,29 +212,55 @@ A featured development project in my engineering portfolio.
 </tr>
 </table>
 
-<details>
-<summary><b>◈ MY ENGINEERING PRINCIPLES</b></summary>
-
-- Build solutions around real-world problems.
-- Prefer clean, modular and maintainable code.
-- Understand the system before optimizing it.
-- Experiment, measure and improve.
-- Keep learning beyond the technology stack.
-
-</details>
-
 ---
 
 ## 05 / EXPERIENCE & ACHIEVEMENTS
 
-| Achievement | Details |
+<div align="center">
+
+| Achievement | Recognition |
 |:---|:---|
-| 🏅 Google Student Ambassador | Google Ambassador Program 2025 |
-| 🚀 Smart India Hackathon | Internal Rank 14 — Selected from 350+ participants |
-| 🛰️ PSIT Vyomnauts | Club Secretary |
-| ⚡ IGNITIA 2027 | Selected — Technical Head |
-| ☁️ AWS | Cloud Practitioner Essentials completed |
-| 📊 Microsoft Fabric | DP-700 certification selected |
+| 🏅 Google Student Ambassador | Ambassador Program 2025 |
+| 🚀 Smart India Hackathon 2026| Internal Rank 14 — Selected from 350+ |
+| 🥉 HackerRank Orchestrate — December 2026 | Rank **#634 / 4,459** · **Top 15% · Bronze Medal** |
+| 🟢 HackerRank Orchestrate — October 2026 | Rank **#854 / 4,094** · **Top 21%** |
+
+
+</div>
+
+### ◈ HACKERRANK ORCHESTRATE — CERTIFICATES
+
+<table>
+<tr>
+<td width="50%" align="center">
+
+
+**DECEMBER 2026**
+
+<img src="./assets/hackerrank-orchestrate-december26.gif" width="100%" alt="December 2026 HackerRank Orchestrate Certificate" />
+
+<img src="https://img.shields.io/badge-BRONZE%20MEDAL-TOP%2015%25-16A34A?style=for-the-badge" />
+
+<sub>Final Rank: 634 / 4,459</sub>
+
+</td>
+<td width="50%" align="center">
+
+**OCTOBER 2026**
+
+<img src="./assets/hackerrank-orchestrate-october26.gif" width="100%" alt="October 2026 HackerRank Orchestrate Certificate" />
+
+<img src="https://img.shields.io/badge-TOP-21%25-2563EB?style=for-the-badge" />
+
+<sub>Final Rank: 854 / 4,094</sub>
+
+</td>
+</tr>
+</table>
+
+**CONSISTENT PROGRESS. BETTER RANKINGS. STRONGER ENGINEERING.**
+
+</div>
 
 ---
 
@@ -256,21 +268,18 @@ A featured development project in my engineering portfolio.
 
 <div align="center">
 
-### ◈ CONTRIBUTION GRAPH
+### ◈ CONTRIBUTION SUMMARY
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SanskarSingh24&bg_color=111110&color=FAF9F5&line=3B82F6&point=8B5CF6&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub Contribution Graph" />
-
-### ◈ STREAK & CONSISTENCY
-
-<img height="170" src="https://streak-stats.demolab.com?user=SanskarSingh24&theme=dark&background=111110&ring=3B82F6&fire=8B5CF6&currStreakLabel=FAF9F5&sideLabels=FAF9F5&dates=9CA3AF&hide_border=true" alt="GitHub Streak" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SanskarSingh24&theme=github_dark" alt="GitHub contribution summary" />
 
 ### ◈ LANGUAGE DISTRIBUTION
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SanskarSingh24&layout=compact&theme=transparent&bg_color=111110&title_color=60A5FA&text_color=FAF9F5&hide_border=true&langs_count=8" alt="Top Languages" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SanskarSingh24&theme=github_dark" alt="Languages by repositories" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SanskarSingh24&theme=github_dark" alt="Most used commit languages" />
 
 ### ◈ CONTRIBUTION SNAKE
 
-<img width="100%" src="https://raw.githubusercontent.com/SanskarSingh24/SanskarSingh24/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
+<img width="100%" src="https://raw.githubusercontent.com/SanskarSingh24/SanskarSingh24/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake" />
 
 </div>
 
